@@ -4,7 +4,7 @@ Hands-on networking labs, routing and switching practice, and troubleshooting no
 
 ## Projects & Labs
 
-- **[Redundant Multi-Router Network with NAT and Layer 2 Security](./redundant-multi-router-lab/)** — Packet Tracer lab covering VLANs, LACP EtherChannel, Rapid PVST+, HSRP, OSPF, DHCP relay, PAT/NAT, ACLs, SSH, and Layer 2 security (Port Security, DHCP Snooping, DAI). Includes `topology.pkt`, `addressing-plan.md`, device configs, verification outputs, and a troubleshooting log.
+- **[Redundant Multi-Router Network with NAT and Layer 2 Security](./Redundant-Multi-Router Network with Layer 2 Security & DHCP Hardening/)** — Packet Tracer lab covering VLANs, LACP EtherChannel, Rapid PVST+, HSRP, OSPF, DHCP relay, PAT/NAT, ACLs, SSH, and Layer 2 security (Port Security, DHCP Snooping, DAI). Includes `topology.pkt`, `addressing-plan.md`, device configs, verification outputs, and a troubleshooting log.
 
 ## Notes
 
