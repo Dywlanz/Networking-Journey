@@ -17,6 +17,14 @@ A Cisco Packet Tracer capstone lab combining VLAN segmentation, LACP EtherChanne
 | R3 Loopback / Relay Target | `172.16.3.1/32` | DHCP relay destination (`ip helper-address`) and OSPF router/loopback reference |
 | R3–R4 External Link & ISP Loopback | `203.0.113.0/30`, `198.51.100.1/32` | PAT outside target and simulated external reachability check (`198.51.100.1`) |
 
+## Lab Credentials
+
+Test 
+Test credentials configured for lab access:
+
+- **SSH / Console Username:** `admin`
+- **Password / Enable Secret:** `cisco123`
+
 ## Verified Behavior & Fault Drills
 
 - **Normal Operation Checks:** Verified 802.1Q trunking with native VLAN 99, LACP EtherChannel bundling (`Fa0/23-24`), Rapid PVST+ root/backup roles, HSRP active/standby failover with preemption, OSPF Area 0 adjacencies, DHCP relay/leasing, PAT translations, ACL/SSH filtering, and Port Security, DHCP Snooping, and Dynamic ARP Inspection (DAI).
